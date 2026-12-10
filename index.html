@@ -3,223 +3,273 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kevin Rey | Portafolio</title>
+    <title>Kevin Rey Vélez · Desarrollo de software y audiovisual</title>
+    <meta name="description" content="Portafolio de Kevin Rey Vélez: estudiante de Ingeniería de Sistemas, desarrollador de software y filmmaker en Acacías, Meta." />
+    <link rel="icon" href="img/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="container_Header">
-      <nav>
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#sobre-mi">Sobre mi</a></li>
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__logo" href="#inicio" aria-label="Inicio">K<span>.</span>R</a>
+      <nav aria-label="Principal">
+        <a href="#perfil" data-magnetic><b>01</b> Perfil</a>
+        <a href="#proyectos" data-magnetic><b>02</b> Proyectos</a>
+        <a href="#trayectoria" data-magnetic><b>03</b> Trayectoria</a>
+        <a href="#contacto" data-magnetic><b>04</b> Contacto</a>
       </nav>
     </header>
 
-    <section class="container_I" id="inicio">
-      <div class="container_items">
-        <img
-          class="foto"
-          src="img/Imagen%20de%20WhatsApp%202025-11-21%20a%20las%2022.01.01_253795fc.jpg"
-          alt="mi cara"
-        />
-      </div>
-
-      <div class="container_items">
-        <h1>
-          <span class="keyname">[</span>Hola, soy:
-          <strong class="name">Kevin Rey</strong><span class="keyname">]</span>
-        </h1>
-        <p>Programador Full stack y ingeniero en sistemas</p>
-
-        <a
-          href="https://www.linkedin.com/in/kevin-rey-a09307248/"
-          target="_blank"
-          rel="noopener noreferrer"
-          ><img
-            class="svg"
-            src="svg/linkedin-1-svgrepo-com.svg"
-            width="50px"
-            alt="LinkedIn"
-        /></a>
-        <a
-          href="https://github.com/kvinjr9"
-          target="_blank"
-          rel="noopener noreferrer"
-          ><img
-            class="svg"
-            src="svg/github-142-svgrepo-com.svg"
-            width="50px"
-            alt="GitHub"
-        /></a>
-      </div>
-    </section>
-
-    <section class="container_inf" id="sobre-mi">
-      <h3>¡Quien soy!</h3>
-      <p>
-        Soy desarrollador web en formacion y estudiante de ingenieria de
-        sistemas con enfoque en el desarrollo de aplicaciones modernas usando
-        diferentes tecnologias y tambien creando aplicaciones para gestiones
-        administrativas de diferentes sectores, me considero una persona
-        proactiva, responsable y orientada en aprendizaje continuo. <br />
-        Actualmente me encuentro fortaleciondo mis habilidades de desarrolo web,
-        inteligencia artifical y quiero llevar mis conosimientos a proyectos
-        reales para asi aportar a la comunidad tecnologica
-      </p>
-    </section>
-
-    <section class="Container_Tec">
-      <div class="container_Texttec">
-        <h3>Tecnologias</h3>
-        <p><span>Frontend & Backend</span></p>
-      </div>
-      <div class="container_Tecinfo">
-        <img src="svg/css-3-svgrepo-com.svg" width="50px" alt="CSS" />
-        <img src="svg/html-svgrepo-com.svg" width="50px" alt="HTML" />
-        <img src="svg/js-svgrepo-com.svg" width="50px" alt="JavaScript" />
-        <img
-          src="svg/typescript-official-svgrepo-com.svg"
-          width="50px"
-          alt="TypeScript"
-        />
-        <img src="svg/react-svgrepo-com.svg" width="50px" alt="React" />
-      </div>
-    </section>
-
-    <section class="container_projects" id="proyectos">
-      <div class="projects_heading">
-        <h3>Proyectos Destacados</h3>
-        <p>Soluciones reales orientadas a productividad y automatizacion.</p>
-      </div>
-
-      <div class="projects_grid">
-        <article class="project_card">
-          <div class="project_media">
-            <img src="img/favicon.png" alt="Logo de GEMA" />
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Acacías, Meta · Disponible desde enero de 2027</p>
+          <h1 class="hero__title">
+            <span class="line"><span>Kevin Yecid</span></span>
+            <span class="line"><span><em>Rey Vélez</em></span></span>
+          </h1>
+          <p class="hero__lead reveal">
+            Estudiante de décimo semestre de Ingeniería de Sistemas. Diseño y
+            construyo software que funciona en producción y cuento historias
+            con video para negocios reales.
+          </p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--solid" href="#proyectos" data-magnetic>Ver proyectos</a>
+            <a class="btn btn--ghost" href="#contacto" data-magnetic>Contacto</a>
           </div>
+        </div>
 
-          <div class="project_content">
-            <p class="project_tag">Sistema Web</p>
-            <h4>GEMA</h4>
-            <p>
-              GEMA es un sistema web que simplifica la gestion de mantenimiento
-              preventivo y control de maquinaria. Monitorea tus equipos,
-              programa mantenimientos y lleva tu operacion al siguiente nivel.
+        <div class="stage" aria-hidden="true">
+          <div class="scene">
+            <div class="orbit orbit--a"></div>
+            <div class="orbit orbit--b"></div>
+            <div class="cube">
+              <div class="face f-front"><span>{ }</span></div>
+              <div class="face f-back"><span>▶</span></div>
+              <div class="face f-right"><span>SQL</span></div>
+              <div class="face f-left"><span>TS</span></div>
+              <div class="face f-top"><span>AI</span></div>
+              <div class="face f-bottom"><span>KR</span></div>
+            </div>
+            <div class="shadow"></div>
+          </div>
+        </div>
+
+        <a class="scroll-hint" href="#perfil" aria-label="Desplazar">
+          <i></i> Desplazar
+        </a>
+      </section>
+
+      <!-- PERFIL -->
+      <section class="section profile" id="perfil">
+        <header class="section__head reveal">
+          <span class="idx">01</span>
+          <h2>Perfil</h2>
+        </header>
+
+        <div class="profile__grid">
+          <figure class="portrait reveal tilt">
+            <img src="img/Imagen%20de%20WhatsApp%202025-11-21%20a%20las%2022.01.01_253795fc.jpg" alt="Retrato de Kevin Rey" />
+            <figcaption>Kevin Rey · Kore-Code</figcaption>
+          </figure>
+
+          <div class="profile__copy">
+            <p class="statement reveal">
+              Más de dos años como técnico en sistemas, desarrollador de
+              aplicaciones web en producción y filmmaker para negocios locales.
+            </p>
+            <p class="reveal">
+              Ganador de los Retos de Transformación Digital de la Gobernación
+              del Meta y certificado en Inteligencia Artificial por MinTIC.
+              Busco aportar a proyectos de tecnología, soporte y producción
+              audiovisual.
             </p>
 
-            <div class="project_features">
-              <div>
-                <h5>Mantenimientos eficientes</h5>
-                <p>
-                  Programa y registra mantenimientos preventivos sin perder el
-                  control del estado de tus equipos.
-                </p>
-              </div>
-
-              <div>
-                <h5>Control de uso</h5>
-                <p>
-                  Registra las horas maquina y genera reportes precisos para la
-                  toma de decisiones.
-                </p>
-              </div>
-
-              <div>
-                <h5>Alertas automaticas</h5>
-                <p>
-                  Recibe notificaciones cuando una maquina este proxima a
-                  mantenimiento.
-                </p>
-              </div>
-            </div>
-
-            <div class="project_actions">
-              <a
-                href="https://gema-co.site/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ir al sitio de GEMA"
-                >Ir al sitio</a
-              >
-            </div>
+            <dl class="facts reveal">
+              <div><dt>10.º</dt><dd>semestre de Ingeniería de Sistemas · UNIMETA</dd></div>
+              <div><dt>2+</dt><dd>años de experiencia técnica</dd></div>
+              <div><dt>1.º</dt><dd>Retos de Transformación Digital, 2025</dd></div>
+            </dl>
           </div>
-        </article>
+        </div>
 
-        <article class="project_card project_card--natbot">
-          <div class="project_media project_media--natbot">
-            <div class="bot_badge">
-              <h5>Natbot</h5>
-              <p>Automatizacion Inteligente en WhatsApp</p>
-            </div>
+        <div class="skills reveal">
+          <article class="skill tilt">
+            <h3>Desarrollo</h3>
+            <p>JavaScript · TypeScript · Python · React · Next.js · Node.js · Express · NestJS · HTML · CSS</p>
+          </article>
+          <article class="skill tilt">
+            <h3>Datos</h3>
+            <p>PostgreSQL · MySQL · SQL · Supabase</p>
+          </article>
+          <article class="skill tilt">
+            <h3>Audiovisual</h3>
+            <p>Video, fotografía y contenido para redes · Meta Ads · Sony A6700 · DJI Osmo Pocket 3</p>
+          </article>
+          <article class="skill tilt">
+            <h3>Infraestructura</h3>
+            <p>Soporte técnico · Redes LAN y switches · Permisos SMB/NTFS · Respaldos</p>
+          </article>
+          <article class="skill tilt">
+            <h3>Herramientas</h3>
+            <p>Git · Vercel · APIs REST · n8n · IA generativa y automatización</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROYECTOS -->
+      <section class="section projects" id="proyectos">
+        <header class="section__head reveal">
+          <span class="idx">02</span>
+          <h2>Proyectos</h2>
+        </header>
+
+        <article class="project reveal">
+          <div class="project__meta">
+            <span class="num">01</span>
+            <span class="tag">SaaS · En producción</span>
           </div>
-
-          <div class="project_content">
-            <p class="project_tag">Automatizacion | WhatsApp Business</p>
-            <h4>Natbot</h4>
+          <div class="project__body">
+            <h3>Turnat</h3>
             <p>
-              Asistente digital 24/7 que automatiza la atencion al cliente y
-              optimiza procesos internos mediante WhatsApp. Funciona como una
-              secretaria virtual que responde consultas, comparte informacion y
-              ejecuta tareas operativas sin intervencion manual.
+              Plataforma multiempresa de agendamiento para barberías, con
+              subdominio por negocio, planes de suscripción y pagos en línea.
             </p>
-            <p class="project_status">Implementado y en funcionamiento</p>
-
-            <div class="project_features">
-              <div>
-                <h5>Atencion continua</h5>
-                <p>
-                  Responde consultas de clientes en cualquier momento, sin
-                  horarios limitados.
-                </p>
-              </div>
-
-              <div>
-                <h5>Procesos internos optimizados</h5>
-                <p>
-                  Automatiza tareas repetitivas para que el equipo se enfoque en
-                  actividades de mayor valor.
-                </p>
-              </div>
-
-              <div>
-                <h5>Escalabilidad sin sobrecostos</h5>
-                <p>
-                  Mejora la experiencia del cliente con respuestas inmediatas
-                  sin aumentar costos operacionales.
-                </p>
-              </div>
-            </div>
-
-            <div class="project_actions">
-              <a
-                href="https://www.instagram.com/crehana_3269/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver cuenta de Instagram del cliente de Natbot"
-                >Ver cliente</a
-              >
-            </div>
+            <ul class="chips"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li><li>Vercel</li></ul>
           </div>
+          <a class="project__link" href="https://kore-code.com" target="_blank" rel="noopener noreferrer" data-magnetic>Kore-Code <i>↗</i></a>
         </article>
-      </div>
-    </section>
 
-    <footer id="contacto">
-      <a href="https://wa.me/573124549427" target="_blank">WhatsApp</a>
-      <a href="mailto:kvinjr9@gmail.com">Correo</a>
-      <a
-        href="https://www.linkedin.com/in/kevin-rey-a09307248/"
-        target="_blank"
-        rel="noopener noreferrer"
-        >LinkedIn</a
-      >
-      <p>© 2025 Kevin Rey. Hecho con café y código. Derechos reservados.</p>
+        <article class="project reveal">
+          <div class="project__meta">
+            <span class="num">02</span>
+            <span class="tag">Sistema web · Ganador</span>
+          </div>
+          <div class="project__body">
+            <h3>GEMA</h3>
+            <p>
+              Gestión de mantenimiento preventivo y control de maquinaria
+              amarilla: horas de uso, información técnica, reportes y alertas
+              automáticas. Ganador de los Retos de Transformación Digital.
+            </p>
+            <ul class="chips"><li>NestJS</li><li>TypeORM</li><li>MySQL</li></ul>
+          </div>
+          <a class="project__link" href="https://gema-co.site/" target="_blank" rel="noopener noreferrer" data-magnetic>Ir al sitio <i>↗</i></a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__meta">
+            <span class="num">03</span>
+            <span class="tag">Automatización · WhatsApp</span>
+          </div>
+          <div class="project__body">
+            <h3>Natbot</h3>
+            <p>
+              Asistente digital 24/7 que automatiza la atención al cliente y
+              procesos internos por WhatsApp, sin intervención manual.
+            </p>
+            <ul class="chips"><li>WhatsApp Business</li><li>n8n</li><li>IA</li></ul>
+          </div>
+          <a class="project__link" href="https://www.instagram.com/crehana_3269/" target="_blank" rel="noopener noreferrer" data-magnetic>Ver cliente <i>↗</i></a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__meta">
+            <span class="num">04</span>
+            <span class="tag">Web · Menú QR</span>
+          </div>
+          <div class="project__body">
+            <h3>El Orejano</h3>
+            <p>
+              Sitio web y menú digital con código QR para un asadero y
+              restaurante en Acacías.
+            </p>
+            <ul class="chips"><li>Web</li><li>QR</li></ul>
+          </div>
+          <span class="project__link project__link--off">Cliente local</span>
+        </article>
+      </section>
+
+      <!-- TRAYECTORIA -->
+      <section class="section path" id="trayectoria">
+        <header class="section__head reveal">
+          <span class="idx">03</span>
+          <h2>Trayectoria</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <time>Actual</time>
+            <div>
+              <h3>Desarrollador de software y filmmaker independiente</h3>
+              <p>Kore-Code · Soluciones web y audiovisuales para pequeñas empresas.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>Mar – May 2026</time>
+            <div>
+              <h3>Técnico en sistemas</h3>
+              <p>Servimacons · Soporte a usuarios, mantenimiento de equipos e instalación de software.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>Abr 2024 – Feb 2026</time>
+            <div>
+              <h3>Técnico en sistemas</h3>
+              <p>Camperautos YR · Soporte, mantenimiento preventivo y correctivo, redes y sistemas operativos.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>Mar 2026</time>
+            <div>
+              <h3>Expositor invitado</h3>
+              <p>Universidad de los Llanos · «La clave del éxito: innovación y estrategia».</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>Sep – Dic 2025</time>
+            <div>
+              <h3>Ganador · Retos de Transformación Digital</h3>
+              <p>Gobernación del Meta · Secretaría de Tecnologías y Sistemas de Información.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>2025</time>
+            <div>
+              <h3>Bootcamp de IA (164 h) y Hackathon HackQuest</h3>
+              <p>MinTIC y CUN · Programa Talento Tech.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <time>En curso</time>
+            <div>
+              <h3>Ingeniería de Sistemas · 10.º semestre</h3>
+              <p>Corporación Universitaria del Meta (UNIMETA) · Villavicencio.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="contact" id="contacto">
+      <p class="eyebrow reveal">04 · Contacto</p>
+      <h2 class="contact__title reveal">Construyamos algo <em>bien hecho.</em></h2>
+      <div class="contact__links reveal">
+        <a href="mailto:kvinjr9@gmail.com" data-magnetic>kvinjr9@gmail.com</a>
+        <a href="https://wa.me/573124549427" target="_blank" rel="noopener noreferrer" data-magnetic>WhatsApp</a>
+        <a href="https://www.linkedin.com/in/kevin-rey-a09307248/" target="_blank" rel="noopener noreferrer" data-magnetic>LinkedIn</a>
+        <a href="https://github.com/kvinjr9" target="_blank" rel="noopener noreferrer" data-magnetic>GitHub</a>
+        <a href="https://kore-code.com" target="_blank" rel="noopener noreferrer" data-magnetic>kore-code.com</a>
+      </div>
+      <p class="contact__legal">© 2026 Kevin Rey Vélez · Acacías, Meta</p>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
